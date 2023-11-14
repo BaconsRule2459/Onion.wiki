@@ -1,0 +1,1 @@
+The onion (Allium Cepa) is a bulb-like vegetable that grows from the ground. It is used in many soups and it flavours the food when added. Although onions make you cry a lot, they are the vegetable of happiness.
