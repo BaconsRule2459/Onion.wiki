@@ -11,3 +11,8 @@ and tumbled off to his death
 Elijah woke up on a hospital bed,
 Surrounded by witches who were very
 well bled, he ended up dead.
+
+There was a guy called Elijah 
+Who was up way too Higher 
+Whilst on Everest He got really cold 
+And he froze and became a icicle
