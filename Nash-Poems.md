@@ -7,5 +7,5 @@ And fell to the ground.
 Nash was bashed,
 By his friend called Dash,
 Whilst bleeding,
-He started dreaming of dashing again.
-> 
+He started dreaming of  
+dashingly handsome. 
