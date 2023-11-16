@@ -8,4 +8,4 @@ Nash was bashed,
 By his friend called Dash,
 Whilst bleeding,
 He started dreaming of  
-dashingly handsome. 
+being dashingly handsome. 
