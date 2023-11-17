@@ -7,5 +7,5 @@ https://github.com/BaconsRule2459/Onion/wiki
 https://github.com/BaconsRule2459/Onion/wiki/Morio-The-Dumb
 Link To Poems: 
 https://github.com/BaconsRule2459/Onion/wiki/Alex-Poems-(still-in-progress)
-https://github.com/BaconsRule2459/Onion/wiki/Morio-The-Dumb
+
 
